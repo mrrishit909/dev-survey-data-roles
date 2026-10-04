@@ -115,6 +115,10 @@ def main():
         A("weight_columns", sum(1 for h in head if "weight" in h.lower())); A("comp_reported", sum(1 for r in rows if r["comp"] is not None))
         A("comp_outside_1k_1m", sum(1 for r in rows if r["comp"] is not None and not r["ok"])); A("comp_max", max(r["comp"] for r in rows if r["comp"] is not None)); A("comp_min", min(r["comp"] for r in rows if r["comp"] is not None))
         A("countries", len({r["country"] for r in rows if r["country"] != ""})); A("pay_sample_employed_with_controls", sum(1 for r in rows if r["s"])); A("columns", len(head) + 0)
+        tally = {}
+        for r in rows:
+            if r["s"]: tally[r["comp"]] = tally.get(r["comp"], 0) + 1
+        top = max(tally.values()); A("pay_sample_modal_count", top); A("pay_sample_modal_value", min(v for v, n in tally.items() if n == top))
         cells = {}
         for r in rows:
             if r["s"]: cells.setdefault((r["country"], r["band"]), []).append(r["comp"])

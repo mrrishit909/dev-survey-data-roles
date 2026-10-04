@@ -100,10 +100,11 @@ def main():
         has_dev = d["DevType"].notna().to_numpy()
         pf, s, con, empok = pay_frame(d, y)
         comp = d["ConvertedCompYearly"]
+        vc = pf["_pay"][s].value_counts()            # pay piles up on round local-currency amounts: the most common value in the pay sample
         for k, v in [("rows", len(d)), ("unique_ids", d["ResponseId"].nunique()), ("devtype_answered", int(has_dev.sum())), ("weight_columns", sum("weight" in c.lower() for c in d.columns)),
                      ("comp_reported", int(comp.notna().sum())), ("comp_outside_1k_1m", int((comp.notna() & ~comp.between(1000, 1_000_000)).sum())), ("comp_max", float(comp.max())), ("comp_min", float(comp.min())),
                      ("countries", int(d["Country"].nunique())), ("pay_sample_employed_with_controls", int(s.sum())), ("pay_sample_cells_ge30", int(pf["_ratio"].notna().sum())),
-                     ("columns", len(d.columns))]:
+                     ("columns", len(d.columns)), ("pay_sample_modal_value", float(vc[vc == vc.max()].index.min())), ("pay_sample_modal_count", int(vc.max()))]:
             aud.append({"edition": y, "key": k, "value": v})
         # roles
         for name, m in G.items():

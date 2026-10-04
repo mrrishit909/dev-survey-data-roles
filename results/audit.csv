@@ -11,6 +11,8 @@ edition,key,value
 2025,pay_sample_employed_with_controls,18868.0
 2025,pay_sample_cells_ge30,15287.0
 2025,columns,172.0
+2025,pay_sample_modal_value,69609.0
+2025,pay_sample_modal_count,277.0
 2024,rows,65437.0
 2024,unique_ids,65437.0
 2024,devtype_answered,59445.0
@@ -23,3 +25,5 @@ edition,key,value
 2024,pay_sample_employed_with_controls,12376.0
 2024,pay_sample_cells_ge30,9014.0
 2024,columns,114.0
+2024,pay_sample_modal_value,64444.0
+2024,pay_sample_modal_count,161.0
