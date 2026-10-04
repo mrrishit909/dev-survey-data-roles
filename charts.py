@@ -105,7 +105,7 @@ def cover():
     ax = axes[1]; y = np.arange(5)[::-1]; v = [100 * BU.loc[g, "python_and_sql"] for g in GROUPS]; ax.barh(y, v, color=[COL[g] for g in GROUPS], height=0.6)
     for yi, vi in zip(y, v): ax.text(vi + 1, yi, f"{vi:.0f}%", va="center", fontsize=13, color=INK)
     ax.set_yticks(y); ax.set_yticklabels([SHORT[g] for g in GROUPS], fontsize=11); ax.set_xlim(0, 100); ax.grid(axis="y", visible=False); ax.set_xlabel("% who worked with both Python and SQL in the past year", fontsize=11); ax.set_title("The toolbox", fontsize=15)
-    fig.suptitle(f"Data roles share a Python + SQL toolbox ({100 * BU.loc['Any data role', 'python_and_sql']:.0f}% vs {100 * BU.loc['Other developers', 'python_and_sql']:.0f}% of other developers) but are paid like their peers; only AI/ML engineers ({p25.loc['AI/ML engineer', 'ratio_median']:.2f}x) and analysts ({p25.loc['Data or business analyst', 'ratio_median']:.2f}x) stand out", x=0.01, ha="left", fontsize=17, color=INK, y=0.985, wrap=True)
+    fig.suptitle(f"Data roles share a Python + SQL toolbox ({100 * BU.loc['Any data role', 'python_and_sql']:.0f}% vs {100 * BU.loc['Other developers', 'python_and_sql']:.0f}% of other developers) and earn {100 * (p25.loc['Any data role', 'ratio_median'] - 1):.0f}% more than peers in the same country and experience; AI/ML engineers ({p25.loc['AI/ML engineer', 'ratio_median']:.2f}x) and analysts ({p25.loc['Data or business analyst', 'ratio_median']:.2f}x) are the extremes", x=0.01, ha="left", fontsize=17, color=INK, y=0.985, wrap=True)
     fig.tight_layout(rect=(0, 0, 1, 0.95)); fig.savefig(HERE / "charts" / "00_cover.png", dpi=100); plt.close(fig)
 
 
