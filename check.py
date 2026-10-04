@@ -221,6 +221,7 @@ def main():
     sel = {t["key"]: t["value"] for t in read_csv("selection.csv")}
     S = lambda k, v: agree("selection " + k, v, sel[k], k in ("respondents", "with_country", "age_answered"))
     S("respondents", len(rows)); S("with_country", Nall)
+    S("data_share_with_country", Nd / Nall)
     for c in sorted(allc, key=lambda c: -allc[c])[:5]: S("country_share_" + c, allc[c] / Nall)
     ages = [r["age"] for r in rows if r["age"] != ""]; S("age_answered", len(ages))
     S("age_18_34_share", sum(1 for a in ages if a in ("18-24 years old", "25-34 years old")) / len(ages)); S("age_55plus_share", sum(1 for a in ages if a in ("55-64 years old", "65 years or older")) / len(ages))

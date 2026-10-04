@@ -192,6 +192,7 @@ def main():
     def add(k, v): sel.append({"key": k, "value": v})
     vc = d["Country"].value_counts()
     add("respondents", len(d)); add("with_country", Nall)
+    add("data_share_with_country", Ndata / Nall)
     for c in vc.index[:5]: add("country_share_" + c, vc[c] / Nall)
     ages = d["Age"].dropna(); add("age_answered", len(ages)); add("age_18_34_share", float(ages.isin(["18-24 years old", "25-34 years old"]).mean())); add("age_55plus_share", float(ages.isin(["55-64 years old", "65 years or older"]).mean()))
     so = d["SOAccount"].dropna(); add("so_account_yes_share", float((so == "Yes").mean())); add("pro_dev_share", float((d["MainBranch"] == PRO).mean()))
