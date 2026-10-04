@@ -101,10 +101,14 @@ def main():
         pf, s, con, empok = pay_frame(d, y)
         comp = d["ConvertedCompYearly"]
         vc = pf["_pay"][s].value_counts()            # pay piles up on round local-currency amounts: the most common value in the pay sample
+        mv = float(vc[vc == vc.max()].index.min()); mp = pf[s & (pf["_pay"] == mv).to_numpy()].groupby(["Currency", "CompTotal"]).size().reset_index(name="n").sort_values(["n", "Currency", "CompTotal"], ascending=[False, True, True])
+        mc = (mp["Currency"].iloc[0], mp["CompTotal"].iloc[0]); mp = mp["n"]; am = float(med_ci(pf["_pay"][G["Any data role"] & s])[1])
         for k, v in [("rows", len(d)), ("unique_ids", d["ResponseId"].nunique()), ("devtype_answered", int(has_dev.sum())), ("weight_columns", sum("weight" in c.lower() for c in d.columns)),
                      ("comp_reported", int(comp.notna().sum())), ("comp_outside_1k_1m", int((comp.notna() & ~comp.between(1000, 1_000_000)).sum())), ("comp_max", float(comp.max())), ("comp_min", float(comp.min())),
                      ("countries", int(d["Country"].nunique())), ("pay_sample_employed_with_controls", int(s.sum())), ("pay_sample_cells_ge30", int(pf["_ratio"].notna().sum())),
-                     ("columns", len(d.columns)), ("pay_sample_modal_value", float(vc[vc == vc.max()].index.min())), ("pay_sample_modal_count", int(vc.max()))]:
+                     ("columns", len(d.columns)), ("pay_sample_modal_value", float(vc[vc == vc.max()].index.min())), ("pay_sample_modal_count", int(vc.max())),
+                     ("pay_sample_modal_currency", mc[0]), ("pay_sample_modal_comptotal", float(mc[1])), ("pay_sample_modal_pairs_n", int(mp.iloc[0])),
+                     ("pay_sample_any_median", am), ("pay_sample_n_at_any_median", int((pf["_pay"][s] == am).sum()))]:
             aud.append({"edition": y, "key": k, "value": v})
         # roles
         for name, m in G.items():

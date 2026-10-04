@@ -51,7 +51,7 @@ def rows_of(name, y):
         for r in rd:
             r = {k: ("" if v == "NA" else v) for k, v in r.items()}           # the file writes a missing answer as NA
             out.append(dict(dev=r["DevType"], main=r["MainBranch"], emp=r["Employment"], country=r["Country"], age=r["Age"], so=r.get("SOAccount", ""), comp=num(r["ConvertedCompYearly"]),
-                            wexp=num(r["WorkExp"]), L=r["LanguageHaveWorkedWith"], D=r["DatabaseHaveWorkedWith"], P=r["PlatformHaveWorkedWith"], M=r["MiscTechHaveWorkedWith"] if y == 2024 else "", id=r["ResponseId"]))
+                            wexp=num(r["WorkExp"]), L=r["LanguageHaveWorkedWith"], D=r["DatabaseHaveWorkedWith"], P=r["PlatformHaveWorkedWith"], M=r["MiscTechHaveWorkedWith"] if y == 2024 else "", id=r["ResponseId"], cur=r["Currency"], ct=num(r["CompTotal"])))
     return out, head
 
 
@@ -119,6 +119,13 @@ def main():
         for r in rows:
             if r["s"]: tally[r["comp"]] = tally.get(r["comp"], 0) + 1
         top = max(tally.values()); A("pay_sample_modal_count", top); A("pay_sample_modal_value", min(v for v, n in tally.items() if n == top))
+        mv = min(v for v, n in tally.items() if n == top); pairs = {}
+        for r in rows:
+            if r["s"] and r["comp"] == mv: pairs[(r["cur"], r["ct"])] = pairs.get((r["cur"], r["ct"]), 0) + 1
+        best = sorted(pairs.items(), key=lambda kv: (-kv[1], kv[0][0], kv[0][1]))[0]
+        agree(f"audit {y} modal currency", 1 if best[0][0] == aud[(str(y), "pay_sample_modal_currency")] else 0, 1, True); A("pay_sample_modal_comptotal", best[0][1]); A("pay_sample_modal_pairs_n", best[1])
+        anyv = sorted(r["comp"] for r in rows if r["s"] and "Any data role" in r["g"]); am = anyv[len(anyv) // 2] if len(anyv) % 2 else (anyv[len(anyv) // 2 - 1] + anyv[len(anyv) // 2]) / 2
+        A("pay_sample_any_median", am); A("pay_sample_n_at_any_median", tally.get(am, 0))
         cells = {}
         for r in rows:
             if r["s"]: cells.setdefault((r["country"], r["band"]), []).append(r["comp"])
