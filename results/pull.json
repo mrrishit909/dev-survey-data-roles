@@ -1,0 +1,15 @@
+{
+  "pulled": "2026-10-04",
+  "files": {
+    "so2025.csv": {
+      "url": "https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/2025/results.csv",
+      "bytes": 140893245,
+      "sha256": "2d1f65308877282edfb4470520eabbc08cb499118432a3dcec6a66c086aa2baa"
+    },
+    "so2024.csv": {
+      "url": "https://github.com/StackExchange/Survey/raw/refs/heads/main/packages/archive/2024/results.csv",
+      "bytes": 159525875,
+      "sha256": "7f2c2dbf6989d00b80a7351de4bb3af4b52b21cc52d5c947891bbc4f4e5cbe49"
+    }
+  }
+}
