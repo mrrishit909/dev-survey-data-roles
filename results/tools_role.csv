@@ -1,0 +1,201 @@
+edition,kind,tool,group,n_group,n_tool,share
+2025,language,Python,Data engineer,567,518,0.9135802469135802
+2025,language,Python,AI/ML engineer,441,416,0.9433106575963719
+2025,language,Python,Data scientist,438,395,0.9018264840182648
+2025,language,Python,Data or business analyst,233,176,0.7553648068669528
+2025,language,Python,Data scientist or AI/ML engineer,879,811,0.9226393629124005
+2025,language,Python,Any data role,1679,1505,0.8963668850506253
+2025,language,Python,Other developers,23547,12492,0.5305134412027009
+2025,language,SQL,Data engineer,567,466,0.8218694885361552
+2025,language,SQL,AI/ML engineer,441,256,0.5804988662131519
+2025,language,SQL,Data scientist,438,288,0.6575342465753424
+2025,language,SQL,Data or business analyst,233,178,0.7639484978540773
+2025,language,SQL,Data scientist or AI/ML engineer,879,544,0.6188850967007964
+2025,language,SQL,Any data role,1679,1188,0.7075640262060751
+2025,language,SQL,Other developers,23547,14338,0.6089098398946787
+2025,language,R,Data engineer,567,60,0.10582010582010581
+2025,language,R,AI/ML engineer,441,47,0.10657596371882086
+2025,language,R,Data scientist,438,181,0.4132420091324201
+2025,language,R,Data or business analyst,233,65,0.27896995708154504
+2025,language,R,Data scientist or AI/ML engineer,879,228,0.2593856655290102
+2025,language,R,Any data role,1679,353,0.21024419297200714
+2025,language,R,Other developers,23547,624,0.02650019110714741
+2025,language,Java,Data engineer,567,139,0.24514991181657847
+2025,language,Java,AI/ML engineer,441,106,0.24036281179138322
+2025,language,Java,Data scientist,438,66,0.1506849315068493
+2025,language,Java,Data or business analyst,233,33,0.14163090128755365
+2025,language,Java,Data scientist or AI/ML engineer,879,172,0.1956769055745165
+2025,language,Java,Any data role,1679,344,0.20488385944014295
+2025,language,Java,Other developers,23547,7086,0.30093005478404894
+2025,language,Scala,Data engineer,567,78,0.13756613756613756
+2025,language,Scala,AI/ML engineer,441,17,0.03854875283446712
+2025,language,Scala,Data scientist,438,22,0.0502283105022831
+2025,language,Scala,Data or business analyst,233,5,0.02145922746781116
+2025,language,Scala,Data scientist or AI/ML engineer,879,39,0.04436860068259386
+2025,language,Scala,Any data role,1679,122,0.07266229898749256
+2025,language,Scala,Other developers,23547,589,0.025013802182868305
+2025,language,JavaScript,Data engineer,567,236,0.41622574955908287
+2025,language,JavaScript,AI/ML engineer,441,218,0.4943310657596372
+2025,language,JavaScript,Data scientist,438,153,0.3493150684931507
+2025,language,JavaScript,Data or business analyst,233,105,0.45064377682403434
+2025,language,JavaScript,Data scientist or AI/ML engineer,879,371,0.42207053469852107
+2025,language,JavaScript,Any data role,1679,712,0.4240619416319238
+2025,language,JavaScript,Other developers,23547,16539,0.7023824691043445
+2025,language,Bash/Shell (all shells),Data engineer,567,322,0.5679012345679012
+2025,language,Bash/Shell (all shells),AI/ML engineer,441,231,0.5238095238095238
+2025,language,Bash/Shell (all shells),Data scientist,438,188,0.4292237442922374
+2025,language,Bash/Shell (all shells),Data or business analyst,233,84,0.3605150214592275
+2025,language,Bash/Shell (all shells),Data scientist or AI/ML engineer,879,419,0.47667804323094426
+2025,language,Bash/Shell (all shells),Any data role,1679,825,0.4913639070875521
+2025,language,Bash/Shell (all shells),Other developers,23547,11467,0.486983479848813
+2025,language,C++,Data engineer,567,69,0.12169312169312169
+2025,language,C++,AI/ML engineer,441,129,0.2925170068027211
+2025,language,C++,Data scientist,438,77,0.17579908675799086
+2025,language,C++,Data or business analyst,233,31,0.13304721030042918
+2025,language,C++,Data scientist or AI/ML engineer,879,206,0.23435722411831628
+2025,language,C++,Any data role,1679,306,0.18225134008338298
+2025,language,C++,Other developers,23547,5178,0.2199006242833482
+2025,database,PostgreSQL,Data engineer,539,337,0.6252319109461967
+2025,database,PostgreSQL,AI/ML engineer,363,229,0.6308539944903582
+2025,database,PostgreSQL,Data scientist,361,187,0.518005540166205
+2025,database,PostgreSQL,Data or business analyst,209,79,0.37799043062200954
+2025,database,PostgreSQL,Data scientist or AI/ML engineer,724,416,0.574585635359116
+2025,database,PostgreSQL,Any data role,1472,832,0.5652173913043478
+2025,database,PostgreSQL,Other developers,19810,11633,0.587228672387683
+2025,database,Microsoft SQL Server,Data engineer,539,215,0.39888682745825604
+2025,database,Microsoft SQL Server,AI/ML engineer,363,69,0.19008264462809918
+2025,database,Microsoft SQL Server,Data scientist,361,121,0.33518005540166207
+2025,database,Microsoft SQL Server,Data or business analyst,209,115,0.5502392344497608
+2025,database,Microsoft SQL Server,Data scientist or AI/ML engineer,724,190,0.26243093922651933
+2025,database,Microsoft SQL Server,Any data role,1472,520,0.3532608695652174
+2025,database,Microsoft SQL Server,Other developers,19810,6184,0.3121655729429581
+2025,database,MySQL,Data engineer,539,176,0.32653061224489793
+2025,database,MySQL,AI/ML engineer,363,144,0.39669421487603307
+2025,database,MySQL,Data scientist,361,128,0.3545706371191136
+2025,database,MySQL,Data or business analyst,209,82,0.3923444976076555
+2025,database,MySQL,Data scientist or AI/ML engineer,724,272,0.3756906077348066
+2025,database,MySQL,Any data role,1472,530,0.360054347826087
+2025,database,MySQL,Other developers,19810,8002,0.4039374053508329
+2025,database,BigQuery,Data engineer,539,136,0.2523191094619666
+2025,database,BigQuery,AI/ML engineer,363,64,0.1763085399449036
+2025,database,BigQuery,Data scientist,361,57,0.15789473684210525
+2025,database,BigQuery,Data or business analyst,209,38,0.18181818181818182
+2025,database,BigQuery,Data scientist or AI/ML engineer,724,121,0.1671270718232044
+2025,database,BigQuery,Any data role,1472,295,0.20040760869565216
+2025,database,BigQuery,Other developers,19810,1147,0.05790005047955578
+2025,database,Databricks SQL,Data engineer,539,126,0.23376623376623376
+2025,database,Databricks SQL,AI/ML engineer,363,42,0.11570247933884298
+2025,database,Databricks SQL,Data scientist,361,61,0.16897506925207756
+2025,database,Databricks SQL,Data or business analyst,209,25,0.11961722488038277
+2025,database,Databricks SQL,Data scientist or AI/ML engineer,724,103,0.14226519337016574
+2025,database,Databricks SQL,Any data role,1472,254,0.17255434782608695
+2025,database,Databricks SQL,Other developers,19810,472,0.023826350328117113
+2025,database,Snowflake,Data engineer,539,122,0.22634508348794063
+2025,database,Snowflake,AI/ML engineer,363,28,0.07713498622589532
+2025,database,Snowflake,Data scientist,361,50,0.13850415512465375
+2025,database,Snowflake,Data or business analyst,209,27,0.1291866028708134
+2025,database,Snowflake,Data scientist or AI/ML engineer,724,78,0.10773480662983426
+2025,database,Snowflake,Any data role,1472,227,0.15421195652173914
+2025,database,Snowflake,Other developers,19810,704,0.03553760726905603
+2025,database,DuckDB,Data engineer,539,90,0.16697588126159554
+2025,database,DuckDB,AI/ML engineer,363,38,0.1046831955922865
+2025,database,DuckDB,Data scientist,361,51,0.14127423822714683
+2025,database,DuckDB,Data or business analyst,209,23,0.11004784688995216
+2025,database,DuckDB,Data scientist or AI/ML engineer,724,89,0.12292817679558012
+2025,database,DuckDB,Any data role,1472,202,0.13722826086956522
+2025,database,DuckDB,Other developers,19810,510,0.02574457344775366
+2025,platform,Amazon Web Services (AWS),Data engineer,496,272,0.5483870967741935
+2025,platform,Amazon Web Services (AWS),AI/ML engineer,382,204,0.5340314136125655
+2025,platform,Amazon Web Services (AWS),Data scientist,327,148,0.4525993883792049
+2025,platform,Amazon Web Services (AWS),Data or business analyst,127,49,0.3858267716535433
+2025,platform,Amazon Web Services (AWS),Data scientist or AI/ML engineer,709,352,0.49647390691114246
+2025,platform,Amazon Web Services (AWS),Any data role,1332,673,0.5052552552552553
+2025,platform,Amazon Web Services (AWS),Other developers,18960,8662,0.4568565400843882
+2025,platform,Microsoft Azure,Data engineer,496,177,0.35685483870967744
+2025,platform,Microsoft Azure,AI/ML engineer,382,98,0.25654450261780104
+2025,platform,Microsoft Azure,Data scientist,327,119,0.363914373088685
+2025,platform,Microsoft Azure,Data or business analyst,127,48,0.3779527559055118
+2025,platform,Microsoft Azure,Data scientist or AI/ML engineer,709,217,0.306064880112835
+2025,platform,Microsoft Azure,Any data role,1332,442,0.33183183183183185
+2025,platform,Microsoft Azure,Other developers,18960,5124,0.270253164556962
+2025,platform,Google Cloud,Data engineer,496,158,0.3185483870967742
+2025,platform,Google Cloud,AI/ML engineer,382,142,0.3717277486910995
+2025,platform,Google Cloud,Data scientist,327,101,0.308868501529052
+2025,platform,Google Cloud,Data or business analyst,127,46,0.36220472440944884
+2025,platform,Google Cloud,Data scientist or AI/ML engineer,709,243,0.3427362482369535
+2025,platform,Google Cloud,Any data role,1332,447,0.3355855855855856
+2025,platform,Google Cloud,Other developers,18960,4537,0.23929324894514767
+2025,platform,Docker,Data engineer,496,347,0.6995967741935484
+2025,platform,Docker,AI/ML engineer,382,310,0.8115183246073299
+2025,platform,Docker,Data scientist,327,210,0.6422018348623854
+2025,platform,Docker,Data or business analyst,127,51,0.4015748031496063
+2025,platform,Docker,Data scientist or AI/ML engineer,709,520,0.7334273624823695
+2025,platform,Docker,Any data role,1332,918,0.6891891891891891
+2025,platform,Docker,Other developers,18960,14063,0.7417194092827004
+2025,platform,Kubernetes,Data engineer,496,161,0.3245967741935484
+2025,platform,Kubernetes,AI/ML engineer,382,133,0.3481675392670157
+2025,platform,Kubernetes,Data scientist,327,72,0.22018348623853212
+2025,platform,Kubernetes,Data or business analyst,127,15,0.11811023622047244
+2025,platform,Kubernetes,Data scientist or AI/ML engineer,709,205,0.28913963328631875
+2025,platform,Kubernetes,Any data role,1332,381,0.28603603603603606
+2025,platform,Kubernetes,Other developers,18960,5727,0.30205696202531646
+2024,library,Pandas,Data engineer,901,595,0.660377358490566
+2024,library,Pandas,Data scientist or ML specialist,934,766,0.8201284796573876
+2024,library,Pandas,Data or business analyst,351,220,0.6267806267806267
+2024,library,Pandas,Any data role,2186,1581,0.7232387923147301
+2024,library,Pandas,Other developers,29542,5562,0.1882743213052603
+2024,library,NumPy,Data engineer,901,421,0.4672586015538291
+2024,library,NumPy,Data scientist or ML specialist,934,757,0.8104925053533191
+2024,library,NumPy,Data or business analyst,351,176,0.5014245014245015
+2024,library,NumPy,Any data role,2186,1354,0.6193961573650503
+2024,library,NumPy,Other developers,29542,5652,0.19132083135874348
+2024,library,Scikit-Learn,Data engineer,901,215,0.2386237513873474
+2024,library,Scikit-Learn,Data scientist or ML specialist,934,698,0.7473233404710921
+2024,library,Scikit-Learn,Data or business analyst,351,114,0.3247863247863248
+2024,library,Scikit-Learn,Any data role,2186,1027,0.469807868252516
+2024,library,Scikit-Learn,Other developers,29542,2501,0.08465912937512694
+2024,library,Torch/PyTorch,Data engineer,901,117,0.12985571587125416
+2024,library,Torch/PyTorch,Data scientist or ML specialist,934,531,0.5685224839400428
+2024,library,Torch/PyTorch,Data or business analyst,351,56,0.15954415954415954
+2024,library,Torch/PyTorch,Any data role,2186,704,0.3220494053064959
+2024,library,Torch/PyTorch,Other developers,29542,2830,0.09579581612619321
+2024,library,TensorFlow,Data engineer,901,125,0.13873473917869034
+2024,library,TensorFlow,Data scientist or ML specialist,934,407,0.43576017130620986
+2024,library,TensorFlow,Data or business analyst,351,60,0.17094017094017094
+2024,library,TensorFlow,Any data role,2186,592,0.2708142726440988
+2024,library,TensorFlow,Other developers,29542,2789,0.09440796154627311
+2024,library,Keras,Data engineer,901,54,0.05993340732519423
+2024,library,Keras,Data scientist or ML specialist,934,279,0.2987152034261242
+2024,library,Keras,Data or business analyst,351,27,0.07692307692307693
+2024,library,Keras,Any data role,2186,360,0.16468435498627632
+2024,library,Keras,Other developers,29542,1057,0.03577956807257464
+2024,library,Hugging Face Transformers,Data engineer,901,50,0.05549389567147614
+2024,library,Hugging Face Transformers,Data scientist or ML specialist,934,272,0.291220556745182
+2024,library,Hugging Face Transformers,Data or business analyst,351,26,0.07407407407407407
+2024,library,Hugging Face Transformers,Any data role,2186,348,0.15919487648673375
+2024,library,Hugging Face Transformers,Other developers,29542,1257,0.042549590413648364
+2024,library,Apache Spark,Data engineer,901,382,0.4239733629300777
+2024,library,Apache Spark,Data scientist or ML specialist,934,178,0.1905781584582441
+2024,library,Apache Spark,Data or business analyst,351,36,0.10256410256410256
+2024,library,Apache Spark,Any data role,2186,596,0.27264409881061297
+2024,library,Apache Spark,Other developers,29542,1134,0.038386026673888025
+2024,library,Apache Kafka,Data engineer,901,215,0.2386237513873474
+2024,library,Apache Kafka,Data scientist or ML specialist,934,72,0.07708779443254818
+2024,library,Apache Kafka,Data or business analyst,351,24,0.06837606837606838
+2024,library,Apache Kafka,Any data role,2186,311,0.1422689844464776
+2024,library,Apache Kafka,Other developers,29542,3578,0.12111569968180895
+2024,library,Hadoop,Data engineer,901,150,0.16648168701442842
+2024,library,Hadoop,Data scientist or ML specialist,934,94,0.1006423982869379
+2024,library,Hadoop,Data or business analyst,351,20,0.05698005698005698
+2024,library,Hadoop,Any data role,2186,264,0.12076852698993595
+2024,library,Hadoop,Other developers,29542,604,0.020445467470042653
+2024,library,mlflow,Data engineer,901,47,0.05216426193118757
+2024,library,mlflow,Data scientist or ML specialist,934,161,0.17237687366167023
+2024,library,mlflow,Data or business analyst,351,8,0.022792022792022793
+2024,library,mlflow,Any data role,2186,216,0.09881061299176579
+2024,library,mlflow,Other developers,29542,250,0.008462527926342157
+2024,library,Tidyverse,Data engineer,901,44,0.048834628190899
+2024,library,Tidyverse,Data scientist or ML specialist,934,146,0.15631691648822268
+2024,library,Tidyverse,Data or business analyst,351,64,0.18233618233618235
+2024,library,Tidyverse,Any data role,2186,254,0.1161939615736505
+2024,library,Tidyverse,Other developers,29542,214,0.007243923904948886
